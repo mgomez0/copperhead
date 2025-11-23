@@ -1,7 +1,3 @@
-[target.'cfg(all(target_arch = "arm", target_os = "none"))']
-runner = "probe-rs run --chip RP2040"
-[build]
-target = "thumbv6m-none-eabi"
+[alias]
+firmware = "build -p firmware --release --target thumbv6m-none-eabi"
 
-[env]
-DEFMT_LOG = "info"
